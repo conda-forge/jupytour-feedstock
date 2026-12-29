@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
   python_min: "3.12"
 
 recipe:
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/j/jupytour/jupytour-${{ version }}.tar.gz
-  sha256: 0a47cff39d5adb0c0305cc3da7b21f70d66af97a4f15ffcfc75209e00eb91b74
+  sha256: b79afb382d31fe2583bcb4710710286fd40e501723531e657f4d8c2777a8ee46
 
 build:
   number: 0
